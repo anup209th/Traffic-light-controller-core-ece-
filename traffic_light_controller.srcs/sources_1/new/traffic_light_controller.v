@@ -52,7 +52,7 @@ module traffic_light_controller(
    count<=0;
    end
    
-   s3: if(count<sec5)
+        s3: if(count<sec5-1)
    begin
    ps<=s3;
    count<=count+1;
@@ -63,7 +63,7 @@ module traffic_light_controller(
    count<=0;
    end
    
-   s4: if(count<sec2)
+        s4: if(count<sec2-1)
     begin
     ps<=s4;
    count<=count+1;
@@ -74,7 +74,7 @@ module traffic_light_controller(
    count<=0;
    end
    
-   s5: if(count<sec3)
+        s5: if(count<sec3-1)
     begin
     ps<=s5;
    count<=count+1;
@@ -85,7 +85,7 @@ module traffic_light_controller(
    count<=0;
    end
    
-   s6: if(count<sec2)
+        s6: if(count<sec2-1)
     begin
     ps<=s6;
    count<=count+1;
